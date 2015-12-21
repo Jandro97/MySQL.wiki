@@ -10,23 +10,59 @@ create table NombreTabla
 (NombreCampo Atrib(),  
 NombreCampo Atrib()  
 )  
+  
 **ej:**  
 create table cliente  
 ( DNI varchar(12) integer,  
 Nombre varchar(25)  
 )  
+  
 **Agregar campo clave a tabla ya existente**  
 alter table NombreTabla  
 add primary key(NombreCampo)  
+    
 **ej:**  
 alter table cliente  
 add primary key(DNI)  
+    
 **Eliminar campo clave de tabla ya existente**  
 alter table NombreTabla    
 drop primary key(NombreCampo)  
+    
 **Modificar longitud del campo de una tabla ya existente**    
 alter table NombreTabla  
-modify NomCampo TipoDato(Numero de longitud)    
+modify NomCampo TipoDato(Numero de longitud)  
+     
 **ej:**  
 alter table Cliente  
-modify DNI varchar(12)  
+modify DNI varchar(12)    
+  
+**Llaves Foraneas(Tabla ya existente)**  
+ALTER TABLE NombreTablaAModificar  
+ADD FOREIGN KEY (CampoCLaveParaRelacionar) REFERENCES OtraTablaParaRelacion (CampDeDichaTablaParaRelacion);  
+  
+**ej:**  
+ALTER TABLE Cliente
+ADD FOREIGN KEY (DNI) REFERENCES Pedido (DNI_Cliente);  
+  
+**Borrar Llave Foranea**  
+ALTER TABLE  
+NombreTabla DROP FOREIGN KEY;      
+  
+**Insertar datos en una tabla**  
+insert into NombreTabla(CampoDondeAñadirInfo,CampoDondeAñadirInfo,CampoDondeAñadirInfo)  
+values('InformacionParaAñadirEnCampo','InformacionParaAñadirEnCampo', 'InformacionParaAñadirEnCampo');  
+    
+**ej:**  
+insert into Producto(Cod_Prod,Descripcion,Precio,stock)  
+values('01','Figura de accion Darth Vader', '50.99','100');  
+  
+**Consultas**  
+Select ColumnasMostradasEnConsulta    
+From NombreTabla    
+where CampoParaComparar Condicion 'DatoCondicion'  
+      
+**ej:**    
+Select *  
+From Pedido  
+where Cod_Producto = '01'    
