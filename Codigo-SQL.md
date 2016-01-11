@@ -81,4 +81,10 @@ where Campo like 'DatoCondicon%'
 **ej:**    
 Select *  
 From Pedido  
-where Nombre like = 'M%'        
+where Nombre like = 'M%'
+  
+**Consultas ordenadas alfabeticamente**  
+Select *    
+From NombreTabla    
+orden by Nombrecolumna (desc en el caso de ordenarlo descendente)    
+        
