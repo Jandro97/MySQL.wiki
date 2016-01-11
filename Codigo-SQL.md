@@ -86,5 +86,5 @@ where Nombre like = 'M%'
 **Consultas ordenadas alfabeticamente**  
 Select *    
 From NombreTabla    
-orden by Nombrecolumna (desc en el caso de ordenarlo descendente)    
+order by Nombrecolumna (desc en el caso de ordenarlo descendente)    
         
