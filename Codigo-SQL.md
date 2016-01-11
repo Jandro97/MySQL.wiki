@@ -86,5 +86,15 @@ where Nombre like = 'M%'
 **Consultas ordenadas alfabeticamente**  
 Select *    
 From NombreTabla    
-order by Nombrecolumna (desc en el caso de ordenarlo descendente)    
+order by Nombrecolumna (desc en el caso de ordenarlo descendente)  
+  
+**Consultar el promedio**  
+Select AVG(ColumnaParaElPromedio)  
+From NombreTabla  
+  
+**ej:**  
+Select AVG(Precio)  
+From Articulos  
+  
+  
         
