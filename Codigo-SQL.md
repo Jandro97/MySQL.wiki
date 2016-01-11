@@ -71,3 +71,14 @@ where Cod_Producto = '01'
 Select distinct    
 From NombreTabla    
 where CampoParaComparar Condicion 'DatoCondicion'    
+  
+
+**Consultas con datos que empiecen con una letra en concreto**  
+Select ColumnasMostradasEnConsulta      
+From NombreTabla    
+where Campo like 'DatoCondicon%'  
+  
+**ej:**    
+Select *  
+From Pedido  
+where Nombre like = 'M%'        
