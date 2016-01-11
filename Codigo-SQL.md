@@ -65,4 +65,9 @@ where CampoParaComparar Condicion 'DatoCondicion'
 **ej:**    
 Select *  
 From Pedido  
-where Cod_Producto = '01'    
+where Cod_Producto = '01' 
+
+**Consultas sin repeticiones**  
+Select distinct    
+From NombreTabla    
+where CampoParaComparar Condicion 'DatoCondicion'    
