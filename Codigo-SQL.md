@@ -32,10 +32,18 @@ drop primary key(NombreCampo)
 **Modificar longitud del campo de una tabla ya existente**    
 alter table NombreTabla  
 modify NomCampo TipoDato(Numero de longitud)  
-     
+   
 **ej:**  
 alter table Cliente  
-modify DNI varchar(12)    
+modify DNI varchar(12)     
+  
+**Modificar campo de una tabla ya existente**      
+Update NombreTabla Set NombreColumna='NombreNuevo'
+where NombreCampClaveArticuloaModificar='ClaveArticuloaModificar'  
+  
+**ej:**  
+UPDATE Articulos SET Nombre = 'Impresora Laser'  
+WHERE Clave_articulo = '6'      
   
 **Llaves Foraneas(Tabla ya existente)**  
 ALTER TABLE NombreTablaAModificar  
