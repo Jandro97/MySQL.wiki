@@ -86,7 +86,7 @@ From NombreTabla
 where CampoParaComparar Condicion 'DatoCondicion'    
   
 
-**Consultas con datos que empiecen con una letra en concreto**  
+**Consultas con datos que empiecen con una letra/Nombre en concreto**  
 Select ColumnasMostradasEnConsulta      
 From NombreTabla    
 where Campo like 'DatoCondicon%'  
