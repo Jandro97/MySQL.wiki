@@ -60,10 +60,15 @@ NombreTabla DROP FOREIGN KEY;
 **Insertar datos en una tabla**  
 insert into NombreTabla(CampoDondeAñadirInfo,CampoDondeAñadirInfo,CampoDondeAñadirInfo)  
 values('InformacionParaAñadirEnCampo','InformacionParaAñadirEnCampo', 'InformacionParaAñadirEnCampo');  
-    
+  
 **ej:**  
 insert into Producto(Cod_Prod,Descripcion,Precio,stock)  
-values('01','Figura de accion Darth Vader', '50.99','100');  
+values('01','Figura de accion Darth Vader', '50.99','100');    
+  
+**Borrar datos de una tabla**  
+DELETE FROM nombre_de_tabla WHERE condiciones  
+**ej:**  
+delete from Articulos where id=6    
   
 **Consultas**  
 Select ColumnasMostradasEnConsulta    
