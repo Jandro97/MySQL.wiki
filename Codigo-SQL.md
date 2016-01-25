@@ -139,8 +139,16 @@ where campoabuscar is null
 SELECT *  
 FROM Equipo  
 where web_oficial is null   
-
-
   
+  
+**Obtener datos excepto de algunos** 
+SELECT *  
+FROM nombre tabla 
+WHERE campoacomparar NOT IN ('campoaexcluir', 'campoaexcluir')  
+  
+**ej:**  
+SELECT *  
+FROM Equipo  
+WHERE ciudad NOT IN ('Valencia', 'Madrid')   
   
         
