@@ -150,5 +150,41 @@ WHERE campoacomparar NOT IN ('campoaexcluir', 'campoaexcluir')
 SELECT *  
 FROM Equipo  
 WHERE ciudad NOT IN ('Valencia', 'Madrid')   
+
+**Buscar datos entre un rango**  
+SELECT *
+FROM nombretabla
+WHERE campo between iniciodelrango and finrango  
+  
+**ej:**  
+SELECT *  
+FROM Partido  
+WHERE fecha between 2011-11-01 and 2011-11-30  
+  
+**Mostrar campos que empiecen por una letra especifica (F)**  
+SELECT *  
+FROM Jugador  
+WHERE nombre REGEXP '^F'
+
+**con varias letras**
+SELECT *  
+FROM Jugador  
+WHERE nombre REGEXP [^F|^C]
+(otra opcion es poniendo un or)  
+  
+
+**Mostrar campos que terminen por una letra especifica (a)**  
+SELECT *  
+FROM Jugador  
+WHERE nombre REGEXP 'a$'  
+  
+**Mostrar campos con numero determinado de caracteres**  
+    
+SELECT *    
+FROM Jugador     
+WHERE nombre REGEXP '^....$'    
+(Cada punto hace referencia a un caracter)  
+
+
   
         
