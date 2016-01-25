@@ -117,7 +117,29 @@ Limit numerodecasillas
 **ej:**  
 Select *    
 From Articulos    
-limit 5  
+limit 5   
+  
+**Fecha actual del sistema**  
+Select current_date();  
+
+**Mostrar dos celdas en una**
+SELECT concat( campo1, " ", campo2 )  
+FROM nombretabla  
+
+**ej:**  
+SELECT concat( nombre, " ", apellido )  
+FROM Jugador  
+
+**Busqueda de campos vacios**  
+SELECT *  
+FROM nombretabla  
+where campoabuscar is null   
+  
+**ej:**  
+SELECT *  
+FROM Equipo  
+where web_oficial is null   
+
 
   
   
