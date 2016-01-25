@@ -108,6 +108,17 @@ From NombreTabla
 **ej:**  
 Select AVG(Precio)  
 From Articulos  
+
+**Limitar busqueda**  
+Select *  
+From NombreTabla
+Limit numerodecasillas  
+  
+**ej:**  
+Select *    
+From Articulos    
+limit 5  
+
   
   
         
