@@ -185,6 +185,11 @@ FROM Jugador
 WHERE nombre REGEXP '^....$'    
 (Cada punto hace referencia a un caracter)  
 
-
+**Insertar datos de una tabla a otra**
+(Las tablas tienen que ser identicas)  
   
+INSERT INTO Nombre_Tabla_para_pegar_datos  
+Select*
+From Nombre_Tabla_para_copiar_datos  
+where Condicion
         
